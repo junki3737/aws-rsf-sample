@@ -116,3 +116,13 @@ sppb-spec
 sppb3-spec
 # 公開リポジトリ名 `sample-reverse-spec-flow` の一部（README の clone/実行例。出所ではない。2026-11-10）
 sample-reverse-spec
+
+# Codex アダプタの公開サンプル説明（2026-12-05、手順 2b）。
+# flask-spec と tutorial-spec は Pallets の公開 OSS Flask のチュートリアルを
+# 解析するときの生成先名。公開コードの場所から導出した例であり、顧客・社内案件を含まない。
+# source-spec は特定の出所を示さない初期化コマンドの汎用例。
+# 反証確認: 3 名とも hosts/codex/README.md のコマンドと配置説明にのみ使用し、
+# 秘密のコード・実測値・非公開システムへの言及を含めていない。
+flask-spec
+tutorial-spec
+source-spec
